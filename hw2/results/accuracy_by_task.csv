@@ -1,0 +1,9 @@
+task_type,baseline,tools,tools_and_skills
+comparison,66.66666666666666,100.0,100.0
+formula,83.33333333333334,100.0,100.0
+inchikey,0.0,100.0,100.0
+lipinski_violations,83.33333333333334,100.0,83.33333333333334
+logp,0.0,100.0,100.0
+molecular_weight,50.0,100.0,100.0
+tpsa,50.0,100.0,100.0
+validation,66.66666666666666,100.0,100.0

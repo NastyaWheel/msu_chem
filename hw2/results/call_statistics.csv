@@ -1,0 +1,4 @@
+agent,min_calls,median_calls,mean_calls,max_calls,mean_chemistry_calls,mean_skill_calls,mean_llm_calls
+baseline,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+tools,1.0,1.0,1.6904761904761905,5.0,1.6904761904761905,0.0,2.1904761904761907
+tools_and_skills,1.0,1.0,2.3095238095238093,8.0,1.7857142857142858,0.5238095238095238,2.6666666666666665

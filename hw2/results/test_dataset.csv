@@ -1,0 +1,43 @@
+task_id,molecule,task_type,prompt,expected
+0,ethanol,formula,Calculate molecular formula for SMILES CCO.,C2H6O
+1,ethanol,molecular_weight,Calculate average molecular weight for SMILES CCO.,46.069
+2,ethanol,logp,Calculate RDKit Crippen LogP for SMILES CCO.,-0.0014
+3,ethanol,tpsa,Calculate RDKit TPSA for SMILES CCO.,20.23
+4,ethanol,inchikey,Calculate standard InChIKey for SMILES CCO.,LFQSCWFLJHTTHZ-UHFFFAOYSA-N
+5,ethanol,lipinski_violations,Calculate the number of Lipinski rule-of-five violations for SMILES CCO.,0
+6,benzene,formula,Calculate molecular formula for SMILES c1ccccc1.,C6H6
+7,benzene,molecular_weight,Calculate average molecular weight for SMILES c1ccccc1.,78.114
+8,benzene,logp,Calculate RDKit Crippen LogP for SMILES c1ccccc1.,1.6866
+9,benzene,tpsa,Calculate RDKit TPSA for SMILES c1ccccc1.,0.0
+10,benzene,inchikey,Calculate standard InChIKey for SMILES c1ccccc1.,UHOVQNZJYSORNB-UHFFFAOYSA-N
+11,benzene,lipinski_violations,Calculate the number of Lipinski rule-of-five violations for SMILES c1ccccc1.,0
+12,aspirin,formula,Calculate molecular formula for SMILES CC(=O)Oc1ccccc1C(=O)O.,C9H8O4
+13,aspirin,molecular_weight,Calculate average molecular weight for SMILES CC(=O)Oc1ccccc1C(=O)O.,180.159
+14,aspirin,logp,Calculate RDKit Crippen LogP for SMILES CC(=O)Oc1ccccc1C(=O)O.,1.3101
+15,aspirin,tpsa,Calculate RDKit TPSA for SMILES CC(=O)Oc1ccccc1C(=O)O.,63.6
+16,aspirin,inchikey,Calculate standard InChIKey for SMILES CC(=O)Oc1ccccc1C(=O)O.,BSYNRYMUTXBXSQ-UHFFFAOYSA-N
+17,aspirin,lipinski_violations,Calculate the number of Lipinski rule-of-five violations for SMILES CC(=O)Oc1ccccc1C(=O)O.,0
+18,caffeine,formula,Calculate molecular formula for SMILES Cn1c(=O)c2c(ncn2C)n(C)c1=O.,C8H10N4O2
+19,caffeine,molecular_weight,Calculate average molecular weight for SMILES Cn1c(=O)c2c(ncn2C)n(C)c1=O.,194.194
+20,caffeine,logp,Calculate RDKit Crippen LogP for SMILES Cn1c(=O)c2c(ncn2C)n(C)c1=O.,-1.0293
+21,caffeine,tpsa,Calculate RDKit TPSA for SMILES Cn1c(=O)c2c(ncn2C)n(C)c1=O.,61.82
+22,caffeine,inchikey,Calculate standard InChIKey for SMILES Cn1c(=O)c2c(ncn2C)n(C)c1=O.,RYYVLZVUVIJVGH-UHFFFAOYSA-N
+23,caffeine,lipinski_violations,Calculate the number of Lipinski rule-of-five violations for SMILES Cn1c(=O)c2c(ncn2C)n(C)c1=O.,0
+24,acetic_acid,formula,Calculate molecular formula for SMILES CC(=O)O.,C2H4O2
+25,acetic_acid,molecular_weight,Calculate average molecular weight for SMILES CC(=O)O.,60.052
+26,acetic_acid,logp,Calculate RDKit Crippen LogP for SMILES CC(=O)O.,0.0909
+27,acetic_acid,tpsa,Calculate RDKit TPSA for SMILES CC(=O)O.,37.3
+28,acetic_acid,inchikey,Calculate standard InChIKey for SMILES CC(=O)O.,QTBSBXVTEAMEQO-UHFFFAOYSA-N
+29,acetic_acid,lipinski_violations,Calculate the number of Lipinski rule-of-five violations for SMILES CC(=O)O.,0
+30,acetone,formula,Calculate molecular formula for SMILES CC(=O)C.,C3H6O
+31,acetone,molecular_weight,Calculate average molecular weight for SMILES CC(=O)C.,58.08
+32,acetone,logp,Calculate RDKit Crippen LogP for SMILES CC(=O)C.,0.5953
+33,acetone,tpsa,Calculate RDKit TPSA for SMILES CC(=O)C.,17.07
+34,acetone,inchikey,Calculate standard InChIKey for SMILES CC(=O)C.,CSCPPACGZOOCGX-UHFFFAOYSA-N
+35,acetone,lipinski_violations,Calculate the number of Lipinski rule-of-five violations for SMILES CC(=O)C.,0
+36,,validation,Is SMILES CCO valid?,True
+37,,validation,Is SMILES C1CC valid?,False
+38,,validation,Is SMILES C(C valid?,False
+39,,comparison,Do CCO and OCC have identical canonical isomeric SMILES?,True
+40,,comparison,Do CCO and COC have identical canonical isomeric SMILES?,False
+41,,comparison,Do c1ccccc1 and C1=CC=CC=C1 have identical canonical isomeric SMILES?,True

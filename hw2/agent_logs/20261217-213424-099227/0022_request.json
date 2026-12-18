@@ -1,0 +1,15 @@
+{
+  "model": "qwen/qwen3.5-9b",
+  "stream": false,
+  "messages": [
+    {
+      "content": "You are a scientific chemistry assistant.",
+      "role": "system"
+    },
+    {
+      "content": "Calculate standard InChIKey for SMILES CC(=O)Oc1ccccc1C(=O)O.\nReturn only a JSON object: {\"answer\": value}.\nUse a JSON number for numerical answers, true or false for booleans,\nand a string for formulas and identifiers. No units or explanations.",
+      "role": "user"
+    }
+  ],
+  "temperature": 0.0
+}
